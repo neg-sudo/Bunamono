@@ -1,0 +1,22 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="na.eth" format="2">
+  <advance width="900"/>
+  <unicode hex="1290"/>
+  <outline>
+    <contour>
+      <point x="451" y="0" type="line"/>
+      <point x="451" y="424" type="line"/>
+      <point x="377" y="435"/>
+      <point x="300" y="522"/>
+      <point x="300" y="604" type="qcurve"/>
+      <point x="300" y="714" type="line"/>
+      <point x="442" y="714" type="line"/>
+      <point x="442" y="631" type="line"/>
+      <point x="442" y="572"/>
+      <point x="493" y="528"/>
+      <point x="551" y="528" type="qcurve"/>
+      <point x="599" y="528" type="line"/>
+      <point x="599" y="0" type="line"/>
+    </contour>
+  </outline>
+</glyph>

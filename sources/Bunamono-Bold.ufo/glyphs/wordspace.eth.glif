@@ -1,0 +1,35 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="wordspace.eth" format="2">
+  <advance width="900"/>
+  <unicode hex="1361"/>
+  <outline>
+    <contour>
+      <point x="450" y="134" type="qcurve"/>
+      <point x="413" y="134"/>
+      <point x="361" y="175"/>
+      <point x="361" y="221" type="qcurve"/>
+      <point x="361" y="269"/>
+      <point x="413" y="308"/>
+      <point x="450" y="308" type="qcurve"/>
+      <point x="487" y="308"/>
+      <point x="539" y="269"/>
+      <point x="539" y="221" type="qcurve"/>
+      <point x="539" y="175"/>
+      <point x="487" y="134"/>
+    </contour>
+    <contour>
+      <point x="450" y="413" type="qcurve"/>
+      <point x="413" y="413"/>
+      <point x="361" y="454"/>
+      <point x="361" y="500" type="qcurve"/>
+      <point x="361" y="548"/>
+      <point x="413" y="587"/>
+      <point x="450" y="587" type="qcurve"/>
+      <point x="487" y="587"/>
+      <point x="539" y="548"/>
+      <point x="539" y="500" type="qcurve"/>
+      <point x="539" y="454"/>
+      <point x="487" y="413"/>
+    </contour>
+  </outline>
+</glyph>

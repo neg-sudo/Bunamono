@@ -1,0 +1,47 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="fiftyMed.eth" format="2">
+  <advance width="900"/>
+  <outline>
+    <contour>
+      <point x="390" y="129" type="line"/>
+      <point x="470" y="313" type="line"/>
+      <point x="465" y="313"/>
+      <point x="455" y="313"/>
+      <point x="450" y="313" type="qcurve"/>
+      <point x="391" y="313"/>
+      <point x="316" y="357"/>
+      <point x="281" y="430"/>
+      <point x="281" y="474" type="qcurve"/>
+      <point x="281" y="580" type="line"/>
+      <point x="372" y="580" type="line"/>
+      <point x="372" y="488" type="line"/>
+      <point x="372" y="461"/>
+      <point x="385" y="418"/>
+      <point x="419" y="393"/>
+      <point x="449" y="393" type="qcurve"/>
+      <point x="478" y="393"/>
+      <point x="512" y="420"/>
+      <point x="527" y="463"/>
+      <point x="527" y="486" type="qcurve"/>
+      <point x="527" y="580" type="line"/>
+      <point x="618" y="580" type="line"/>
+      <point x="618" y="529" type="line"/>
+      <point x="618" y="482"/>
+      <point x="604" y="418"/>
+      <point x="591" y="387" type="qcurve"/>
+      <point x="481" y="129" type="line"/>
+    </contour>
+    <contour>
+      <point x="148" y="710" type="line"/>
+      <point x="148" y="783" type="line"/>
+      <point x="751" y="783" type="line"/>
+      <point x="751" y="710" type="line"/>
+    </contour>
+    <contour>
+      <point x="148" y="-10" type="line"/>
+      <point x="148" y="63" type="line"/>
+      <point x="751" y="63" type="line"/>
+      <point x="751" y="-10" type="line"/>
+    </contour>
+  </outline>
+</glyph>

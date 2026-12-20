@@ -1,0 +1,54 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="xwe.eth" format="2">
+  <advance width="900"/>
+  <unicode hex="128D"/>
+  <outline>
+    <contour>
+      <point x="460" y="268" type="line"/>
+      <point x="460" y="341" type="line"/>
+      <point x="642" y="341" type="line"/>
+      <point x="642" y="268" type="line"/>
+    </contour>
+    <contour>
+      <point x="608" y="315" type="line"/>
+      <point x="608" y="435" type="line"/>
+      <point x="692" y="435" type="line"/>
+      <point x="692" y="315" type="line"/>
+    </contour>
+    <contour>
+      <point x="807" y="186" type="line"/>
+      <point x="777" y="186"/>
+      <point x="730" y="231"/>
+      <point x="719" y="268" type="qcurve"/>
+      <point x="579" y="268" type="line"/>
+      <point x="579" y="341" type="line"/>
+      <point x="793" y="341" type="line"/>
+      <point x="827" y="186" type="line"/>
+    </contour>
+    <contour>
+      <point x="421" y="0" type="line"/>
+      <point x="421" y="462" type="line"/>
+      <point x="341" y="465"/>
+      <point x="253" y="547"/>
+      <point x="253" y="637" type="qcurve"/>
+      <point x="253" y="713" type="line"/>
+      <point x="344" y="713" type="line"/>
+      <point x="344" y="645" type="line"/>
+      <point x="344" y="580"/>
+      <point x="394" y="536"/>
+      <point x="446" y="536" type="qcurve"/>
+      <point x="512" y="536" type="line"/>
+      <point x="512" y="0" type="line"/>
+    </contour>
+    <contour>
+      <point x="73" y="481" type="line"/>
+      <point x="107" y="636" type="line"/>
+      <point x="321" y="636" type="line"/>
+      <point x="321" y="563" type="line"/>
+      <point x="181" y="563" type="line"/>
+      <point x="171" y="526"/>
+      <point x="123" y="481"/>
+      <point x="93" y="481" type="qcurve"/>
+    </contour>
+  </outline>
+</glyph>

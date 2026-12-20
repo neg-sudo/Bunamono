@@ -1,0 +1,35 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="so.eth" format="2">
+  <advance width="900"/>
+  <unicode hex="1236"/>
+  <outline>
+    <contour>
+      <point x="492" y="598" type="line"/>
+      <point x="401" y="598" type="line"/>
+      <point x="401" y="760" type="line"/>
+      <point x="492" y="760" type="line"/>
+    </contour>
+    <contour>
+      <point x="322" y="0" type="line"/>
+      <point x="231" y="0" type="line"/>
+      <point x="231" y="359" type="line"/>
+      <point x="231" y="439"/>
+      <point x="276" y="553"/>
+      <point x="372" y="613"/>
+      <point x="448" y="613" type="qcurve"/>
+      <point x="524" y="613"/>
+      <point x="621" y="550"/>
+      <point x="669" y="437"/>
+      <point x="669" y="361" type="qcurve"/>
+      <point x="669" y="240" type="line"/>
+      <point x="578" y="240" type="line"/>
+      <point x="578" y="353" type="line"/>
+      <point x="578" y="435"/>
+      <point x="523" y="533"/>
+      <point x="448" y="533" type="qcurve"/>
+      <point x="380" y="533"/>
+      <point x="322" y="440"/>
+      <point x="322" y="354" type="qcurve"/>
+    </contour>
+  </outline>
+</glyph>

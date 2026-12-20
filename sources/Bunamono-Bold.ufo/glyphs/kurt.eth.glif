@@ -1,0 +1,28 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="kurt.eth" format="2">
+  <advance width="900"/>
+  <unicode hex="1399"/>
+  <outline>
+    <contour>
+      <point x="283" y="0" type="line"/>
+      <point x="283" y="614" type="line"/>
+      <point x="431" y="614" type="line"/>
+      <point x="431" y="0" type="line"/>
+    </contour>
+    <contour>
+      <point x="584" y="202" type="line"/>
+      <point x="545" y="202"/>
+      <point x="499" y="242"/>
+      <point x="487" y="269" type="qcurve"/>
+      <point x="367" y="269" type="line"/>
+      <point x="367" y="371" type="line"/>
+      <point x="487" y="371" type="line"/>
+      <point x="499" y="398"/>
+      <point x="545" y="438"/>
+      <point x="584" y="438" type="qcurve"/>
+      <point x="617" y="438" type="line"/>
+      <point x="590" y="320" type="line"/>
+      <point x="617" y="202" type="line"/>
+    </contour>
+  </outline>
+</glyph>

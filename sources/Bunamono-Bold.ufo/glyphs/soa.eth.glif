@@ -1,0 +1,50 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="soa.eth" format="2">
+  <advance width="900"/>
+  <unicode hex="2D83"/>
+  <outline>
+    <contour>
+      <point x="115" y="203" type="line"/>
+      <point x="142" y="321" type="line"/>
+      <point x="115" y="439" type="line"/>
+      <point x="148" y="439" type="line"/>
+      <point x="187" y="439"/>
+      <point x="233" y="399"/>
+      <point x="245" y="372" type="qcurve"/>
+      <point x="365" y="372" type="line"/>
+      <point x="365" y="270" type="line"/>
+      <point x="245" y="270" type="line"/>
+      <point x="233" y="243"/>
+      <point x="187" y="203"/>
+      <point x="148" y="203" type="qcurve"/>
+    </contour>
+    <contour>
+      <point x="619" y="564" type="line"/>
+      <point x="471" y="564" type="line"/>
+      <point x="471" y="760" type="line"/>
+      <point x="619" y="760" type="line"/>
+    </contour>
+    <contour>
+      <point x="454" y="0" type="line"/>
+      <point x="306" y="0" type="line"/>
+      <point x="306" y="364" type="line"/>
+      <point x="306" y="439"/>
+      <point x="356" y="545"/>
+      <point x="461" y="602"/>
+      <point x="543" y="602" type="qcurve"/>
+      <point x="630" y="602"/>
+      <point x="737" y="542"/>
+      <point x="785" y="436"/>
+      <point x="785" y="366" type="qcurve"/>
+      <point x="785" y="237" type="line"/>
+      <point x="637" y="237" type="line"/>
+      <point x="637" y="358" type="line"/>
+      <point x="637" y="411"/>
+      <point x="599" y="479"/>
+      <point x="547" y="479" type="qcurve"/>
+      <point x="496" y="479"/>
+      <point x="454" y="417"/>
+      <point x="454" y="359" type="qcurve"/>
+    </contour>
+  </outline>
+</glyph>

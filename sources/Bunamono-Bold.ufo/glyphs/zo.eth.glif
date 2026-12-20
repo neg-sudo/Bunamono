@@ -1,0 +1,21 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="zo.eth" format="2">
+  <advance width="900"/>
+  <unicode hex="12DE"/>
+  <outline>
+    <contour>
+      <point x="376" y="0" type="line"/>
+      <point x="228" y="0" type="line"/>
+      <point x="228" y="714" type="line"/>
+      <point x="376" y="714" type="line"/>
+      <point x="376" y="430" type="line"/>
+      <point x="525" y="430" type="line"/>
+      <point x="525" y="714" type="line"/>
+      <point x="673" y="714" type="line"/>
+      <point x="673" y="161" type="line"/>
+      <point x="525" y="161" type="line"/>
+      <point x="525" y="312" type="line"/>
+      <point x="376" y="312" type="line"/>
+    </contour>
+  </outline>
+</glyph>

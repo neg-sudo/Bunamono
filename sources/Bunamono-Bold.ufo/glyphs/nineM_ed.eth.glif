@@ -1,0 +1,45 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="nineMed.eth" format="2">
+  <advance width="900"/>
+  <outline>
+    <contour>
+      <point x="449" y="116" type="qcurve"/>
+      <point x="358" y="116"/>
+      <point x="264" y="206"/>
+      <point x="264" y="288" type="qcurve"/>
+      <point x="264" y="595" type="line"/>
+      <point x="408" y="595" type="line"/>
+      <point x="408" y="504" type="line"/>
+      <point x="492" y="504" type="line"/>
+      <point x="492" y="595" type="line"/>
+      <point x="636" y="595" type="line"/>
+      <point x="636" y="286" type="line"/>
+      <point x="636" y="236"/>
+      <point x="598" y="159"/>
+      <point x="516" y="116"/>
+    </contour>
+    <contour>
+      <point x="451" y="234" type="qcurve"/>
+      <point x="475" y="234"/>
+      <point x="492" y="269"/>
+      <point x="492" y="301" type="qcurve"/>
+      <point x="492" y="429" type="line"/>
+      <point x="408" y="429" type="line"/>
+      <point x="408" y="297" type="line"/>
+      <point x="408" y="266"/>
+      <point x="429" y="234"/>
+    </contour>
+    <contour>
+      <point x="140" y="691" type="line"/>
+      <point x="140" y="793" type="line"/>
+      <point x="759" y="793" type="line"/>
+      <point x="759" y="691" type="line"/>
+    </contour>
+    <contour>
+      <point x="140" y="-35" type="line"/>
+      <point x="140" y="67" type="line"/>
+      <point x="759" y="67" type="line"/>
+      <point x="759" y="-35" type="line"/>
+    </contour>
+  </outline>
+</glyph>

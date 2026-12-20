@@ -1,0 +1,36 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="naa.eth" format="2">
+  <advance width="900"/>
+  <unicode hex="1293"/>
+  <outline>
+    <contour>
+      <point x="237" y="271" type="line"/>
+      <point x="237" y="313" type="line"/>
+      <point x="237" y="417"/>
+      <point x="271" y="568"/>
+      <point x="344" y="666"/>
+      <point x="456" y="714"/>
+      <point x="534" y="714" type="qcurve"/>
+      <point x="629" y="714" type="line"/>
+      <point x="663" y="559" type="line"/>
+      <point x="643" y="559" type="line"/>
+      <point x="615" y="559"/>
+      <point x="568" y="599"/>
+      <point x="555" y="641" type="qcurve"/>
+      <point x="530" y="641" type="line"/>
+      <point x="466" y="641"/>
+      <point x="375" y="583"/>
+      <point x="328" y="437"/>
+      <point x="328" y="304" type="qcurve"/>
+      <point x="328" y="295" type="line"/>
+    </contour>
+    <contour>
+      <point x="413" y="0" type="line"/>
+      <point x="413" y="271" type="line"/>
+      <point x="237" y="271" type="line"/>
+      <point x="277" y="338" type="line"/>
+      <point x="504" y="338" type="line"/>
+      <point x="504" y="0" type="line"/>
+    </contour>
+  </outline>
+</glyph>

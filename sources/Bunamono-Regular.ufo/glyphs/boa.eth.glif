@@ -1,0 +1,43 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="boa.eth" format="2">
+  <advance width="900"/>
+  <unicode hex="2D85"/>
+  <outline>
+    <contour>
+      <point x="128" y="207" type="line"/>
+      <point x="154" y="325" type="line"/>
+      <point x="128" y="443" type="line"/>
+      <point x="152" y="443" type="line"/>
+      <point x="184" y="443"/>
+      <point x="229" y="390"/>
+      <point x="236" y="362" type="qcurve"/>
+      <point x="376" y="362" type="line"/>
+      <point x="376" y="289" type="line"/>
+      <point x="236" y="289" type="line"/>
+      <point x="229" y="261"/>
+      <point x="184" y="207"/>
+      <point x="152" y="207" type="qcurve"/>
+    </contour>
+    <contour>
+      <point x="426" y="0" type="line"/>
+      <point x="335" y="0" type="line"/>
+      <point x="335" y="470" type="line"/>
+      <point x="335" y="593"/>
+      <point x="437" y="724"/>
+      <point x="552" y="724" type="qcurve"/>
+      <point x="628" y="724"/>
+      <point x="725" y="661"/>
+      <point x="773" y="548"/>
+      <point x="773" y="472" type="qcurve"/>
+      <point x="773" y="240" type="line"/>
+      <point x="682" y="240" type="line"/>
+      <point x="682" y="464" type="line"/>
+      <point x="682" y="546"/>
+      <point x="627" y="644"/>
+      <point x="552" y="644" type="qcurve"/>
+      <point x="484" y="644"/>
+      <point x="426" y="551"/>
+      <point x="426" y="465" type="qcurve"/>
+    </contour>
+  </outline>
+</glyph>

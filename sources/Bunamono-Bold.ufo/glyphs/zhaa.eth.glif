@@ -1,0 +1,49 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="zhaa.eth" format="2">
+  <advance width="900"/>
+  <unicode hex="12E3"/>
+  <outline>
+    <contour>
+      <point x="520" y="0" type="line"/>
+      <point x="520" y="292" type="line"/>
+      <point x="380" y="292" type="line"/>
+      <point x="380" y="150" type="line"/>
+      <point x="241" y="150" type="line"/>
+      <point x="241" y="486" type="line"/>
+      <point x="241" y="516"/>
+      <point x="226" y="555"/>
+      <point x="199" y="574"/>
+      <point x="183" y="574" type="qcurve"/>
+      <point x="177" y="574" type="line"/>
+      <point x="162" y="539"/>
+      <point x="116" y="505"/>
+      <point x="77" y="505" type="qcurve"/>
+      <point x="55" y="505" type="line"/>
+      <point x="92" y="669" type="line"/>
+      <point x="195" y="669" type="line"/>
+      <point x="265" y="669"/>
+      <point x="346" y="625"/>
+      <point x="380" y="546"/>
+      <point x="380" y="492" type="qcurve"/>
+      <point x="380" y="403" type="line"/>
+      <point x="520" y="403" type="line"/>
+      <point x="520" y="492" type="line"/>
+      <point x="520" y="546"/>
+      <point x="554" y="625"/>
+      <point x="636" y="669"/>
+      <point x="705" y="669" type="qcurve"/>
+      <point x="808" y="669" type="line"/>
+      <point x="845" y="505" type="line"/>
+      <point x="823" y="505" type="line"/>
+      <point x="784" y="505"/>
+      <point x="739" y="539"/>
+      <point x="723" y="574" type="qcurve"/>
+      <point x="717" y="574" type="line"/>
+      <point x="702" y="574"/>
+      <point x="674" y="555"/>
+      <point x="659" y="516"/>
+      <point x="659" y="486" type="qcurve"/>
+      <point x="659" y="0" type="line"/>
+    </contour>
+  </outline>
+</glyph>

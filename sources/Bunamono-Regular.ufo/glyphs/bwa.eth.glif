@@ -1,0 +1,42 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="bwa.eth" format="2">
+  <advance width="900"/>
+  <unicode hex="1267"/>
+  <outline>
+    <contour>
+      <point x="116" y="-82" type="line"/>
+      <point x="150" y="73" type="line"/>
+      <point x="749" y="73" type="line"/>
+      <point x="783" y="-82" type="line"/>
+      <point x="763" y="-82" type="line"/>
+      <point x="733" y="-82"/>
+      <point x="686" y="-37"/>
+      <point x="675" y="0" type="qcurve"/>
+      <point x="224" y="0" type="line"/>
+      <point x="214" y="-37"/>
+      <point x="166" y="-82"/>
+      <point x="136" y="-82" type="qcurve"/>
+    </contour>
+    <contour>
+      <point x="550" y="0" type="line"/>
+      <point x="550" y="465" type="line"/>
+      <point x="550" y="551"/>
+      <point x="492" y="644"/>
+      <point x="424" y="644" type="qcurve"/>
+      <point x="349" y="644"/>
+      <point x="294" y="546"/>
+      <point x="294" y="464" type="qcurve"/>
+      <point x="294" y="240" type="line"/>
+      <point x="203" y="240" type="line"/>
+      <point x="203" y="472" type="line"/>
+      <point x="203" y="548"/>
+      <point x="251" y="661"/>
+      <point x="349" y="724"/>
+      <point x="424" y="724" type="qcurve"/>
+      <point x="539" y="724"/>
+      <point x="641" y="593"/>
+      <point x="641" y="470" type="qcurve"/>
+      <point x="641" y="0" type="line"/>
+    </contour>
+  </outline>
+</glyph>

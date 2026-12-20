@@ -1,0 +1,45 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Agrave" format="2">
+  <advance width="900"/>
+  <unicode hex="00C0"/>
+  <outline>
+    <contour>
+      <point x="676" y="0" type="line"/>
+      <point x="590" y="221" type="line"/>
+      <point x="307" y="221" type="line"/>
+      <point x="222" y="0" type="line"/>
+      <point x="131" y="0" type="line"/>
+      <point x="410" y="717" type="line"/>
+      <point x="491" y="717" type="line"/>
+      <point x="769" y="0" type="line"/>
+    </contour>
+    <contour>
+      <point x="483" y="517" type="line"/>
+      <point x="480" y="525"/>
+      <point x="466" y="567"/>
+      <point x="453" y="612"/>
+      <point x="449" y="624" type="qcurve"/>
+      <point x="444" y="604"/>
+      <point x="433" y="563"/>
+      <point x="422" y="529"/>
+      <point x="418" y="517" type="qcurve"/>
+      <point x="337" y="301" type="line"/>
+      <point x="563" y="301" type="line"/>
+    </contour>
+    <contour>
+      <point x="424" y="944" type="line"/>
+      <point x="435" y="922"/>
+      <point x="468" y="867"/>
+      <point x="505" y="815"/>
+      <point x="520" y="796" type="qcurve"/>
+      <point x="520" y="784" type="line"/>
+      <point x="461" y="784" type="line"/>
+      <point x="444" y="798"/>
+      <point x="402" y="837"/>
+      <point x="361" y="880"/>
+      <point x="328" y="920"/>
+      <point x="319" y="934" type="qcurve"/>
+      <point x="319" y="944" type="line"/>
+    </contour>
+  </outline>
+</glyph>

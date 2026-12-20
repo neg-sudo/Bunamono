@@ -1,0 +1,36 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="zu.eth" format="2">
+  <advance width="900"/>
+  <unicode hex="12D9"/>
+  <outline>
+    <contour>
+      <point x="711" y="253" type="line"/>
+      <point x="680" y="253"/>
+      <point x="635" y="307"/>
+      <point x="627" y="335" type="qcurve"/>
+      <point x="487" y="335" type="line"/>
+      <point x="487" y="408" type="line"/>
+      <point x="627" y="408" type="line"/>
+      <point x="635" y="436"/>
+      <point x="680" y="489"/>
+      <point x="711" y="489" type="qcurve"/>
+      <point x="735" y="489" type="line"/>
+      <point x="709" y="371" type="line"/>
+      <point x="735" y="253" type="line"/>
+    </contour>
+    <contour>
+      <point x="164" y="0" type="line"/>
+      <point x="164" y="714" type="line"/>
+      <point x="255" y="714" type="line"/>
+      <point x="255" y="412" type="line"/>
+      <point x="442" y="412" type="line"/>
+      <point x="442" y="714" type="line"/>
+      <point x="533" y="714" type="line"/>
+      <point x="533" y="0" type="line"/>
+      <point x="442" y="0" type="line"/>
+      <point x="442" y="333" type="line"/>
+      <point x="255" y="333" type="line"/>
+      <point x="255" y="0" type="line"/>
+    </contour>
+  </outline>
+</glyph>

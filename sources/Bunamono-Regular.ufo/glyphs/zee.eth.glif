@@ -1,0 +1,43 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="zee.eth" format="2">
+  <advance width="900"/>
+  <unicode hex="12DC"/>
+  <outline>
+    <contour>
+      <point x="430" y="0" type="line"/>
+      <point x="430" y="264" type="line"/>
+      <point x="601" y="264" type="line"/>
+      <point x="675" y="264"/>
+      <point x="749" y="197"/>
+      <point x="749" y="132" type="qcurve"/>
+      <point x="749" y="76"/>
+      <point x="668" y="0"/>
+      <point x="574" y="0" type="qcurve"/>
+    </contour>
+    <contour>
+      <point x="521" y="66" type="line"/>
+      <point x="567" y="66" type="line"/>
+      <point x="620" y="66"/>
+      <point x="660" y="101"/>
+      <point x="660" y="132" type="qcurve"/>
+      <point x="660" y="164"/>
+      <point x="625" y="196"/>
+      <point x="585" y="196" type="qcurve"/>
+      <point x="521" y="196" type="line"/>
+    </contour>
+    <contour>
+      <point x="152" y="0" type="line"/>
+      <point x="152" y="714" type="line"/>
+      <point x="243" y="714" type="line"/>
+      <point x="243" y="412" type="line"/>
+      <point x="430" y="412" type="line"/>
+      <point x="430" y="714" type="line"/>
+      <point x="521" y="714" type="line"/>
+      <point x="521" y="0" type="line"/>
+      <point x="430" y="0" type="line"/>
+      <point x="430" y="333" type="line"/>
+      <point x="243" y="333" type="line"/>
+      <point x="243" y="0" type="line"/>
+    </contour>
+  </outline>
+</glyph>

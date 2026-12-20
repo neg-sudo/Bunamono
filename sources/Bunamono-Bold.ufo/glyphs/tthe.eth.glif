@@ -1,0 +1,40 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="tthe.eth" format="2">
+  <advance width="900"/>
+  <unicode hex="AB05"/>
+  <outline>
+    <contour>
+      <point x="267" y="254" type="line"/>
+      <point x="267" y="356" type="line"/>
+      <point x="620" y="356" type="line"/>
+      <point x="620" y="254" type="line"/>
+    </contour>
+    <contour>
+      <point x="370" y="564" type="line"/>
+      <point x="280" y="760" type="line"/>
+      <point x="431" y="760" type="line"/>
+      <point x="521" y="564" type="line"/>
+    </contour>
+    <contour>
+      <point x="210" y="0" type="line"/>
+      <point x="210" y="366" type="line"/>
+      <point x="210" y="436"/>
+      <point x="259" y="542"/>
+      <point x="365" y="602"/>
+      <point x="452" y="602" type="qcurve"/>
+      <point x="575" y="602"/>
+      <point x="689" y="477"/>
+      <point x="689" y="364" type="qcurve"/>
+      <point x="689" y="0" type="line"/>
+      <point x="541" y="0" type="line"/>
+      <point x="541" y="359" type="line"/>
+      <point x="541" y="417"/>
+      <point x="500" y="479"/>
+      <point x="451" y="479" type="qcurve"/>
+      <point x="397" y="479"/>
+      <point x="358" y="411"/>
+      <point x="358" y="358" type="qcurve"/>
+      <point x="358" y="0" type="line"/>
+    </contour>
+  </outline>
+</glyph>

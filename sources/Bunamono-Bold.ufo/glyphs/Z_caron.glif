@@ -1,0 +1,40 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Zcaron" format="2">
+  <advance width="900"/>
+  <unicode hex="017D"/>
+  <outline>
+    <contour>
+      <point x="715" y="0" type="line"/>
+      <point x="184" y="0" type="line"/>
+      <point x="184" y="98" type="line"/>
+      <point x="526" y="589" type="line"/>
+      <point x="193" y="589" type="line"/>
+      <point x="193" y="714" type="line"/>
+      <point x="706" y="714" type="line"/>
+      <point x="706" y="616" type="line"/>
+      <point x="364" y="125" type="line"/>
+      <point x="715" y="125" type="line"/>
+    </contour>
+    <contour>
+      <point x="368" y="774" type="line"/>
+      <point x="354" y="797"/>
+      <point x="309" y="851"/>
+      <point x="262" y="903"/>
+      <point x="243" y="921" type="qcurve"/>
+      <point x="243" y="934" type="line"/>
+      <point x="342" y="934" type="line"/>
+      <point x="368" y="918"/>
+      <point x="428" y="875"/>
+      <point x="454" y="848" type="qcurve"/>
+      <point x="480" y="875"/>
+      <point x="542" y="918"/>
+      <point x="568" y="934" type="qcurve"/>
+      <point x="667" y="934" type="line"/>
+      <point x="667" y="921" type="line"/>
+      <point x="649" y="903"/>
+      <point x="601" y="851"/>
+      <point x="556" y="797"/>
+      <point x="542" y="774" type="qcurve"/>
+    </contour>
+  </outline>
+</glyph>

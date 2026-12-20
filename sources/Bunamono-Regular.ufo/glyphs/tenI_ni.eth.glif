@@ -1,0 +1,44 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="tenIni.eth" format="2">
+  <advance width="900"/>
+  <outline>
+    <contour>
+      <point x="314" y="710" type="line"/>
+      <point x="314" y="783" type="line"/>
+      <point x="729" y="783" type="line"/>
+      <point x="729" y="710" type="line"/>
+    </contour>
+    <contour>
+      <point x="314" y="-10" type="line"/>
+      <point x="314" y="63" type="line"/>
+      <point x="729" y="63" type="line"/>
+      <point x="729" y="-10" type="line"/>
+    </contour>
+    <contour>
+      <point x="387" y="129" type="line"/>
+      <point x="387" y="597" type="line"/>
+      <point x="478" y="597" type="line"/>
+      <point x="478" y="129" type="line"/>
+    </contour>
+    <contour>
+      <point x="176" y="628" type="line"/>
+      <point x="210" y="783" type="line"/>
+      <point x="424" y="783" type="line"/>
+      <point x="424" y="710" type="line"/>
+      <point x="284" y="710" type="line"/>
+      <point x="274" y="673"/>
+      <point x="226" y="628"/>
+      <point x="196" y="628" type="qcurve"/>
+    </contour>
+    <contour>
+      <point x="171" y="-92" type="line"/>
+      <point x="205" y="63" type="line"/>
+      <point x="419" y="63" type="line"/>
+      <point x="419" y="-10" type="line"/>
+      <point x="279" y="-10" type="line"/>
+      <point x="269" y="-47"/>
+      <point x="221" y="-92"/>
+      <point x="191" y="-92" type="qcurve"/>
+    </contour>
+  </outline>
+</glyph>

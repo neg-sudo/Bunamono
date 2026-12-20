@@ -1,0 +1,51 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="waGlottal.eth" format="2">
+  <advance width="900"/>
+  <unicode hex="12A7"/>
+  <outline>
+    <contour>
+      <point x="272" y="0" type="line"/>
+      <point x="432" y="362" type="line"/>
+      <point x="306" y="362" type="line"/>
+      <point x="306" y="673" type="line"/>
+      <point x="454" y="673" type="line"/>
+      <point x="454" y="474" type="line"/>
+      <point x="630" y="474" type="line"/>
+      <point x="589" y="384" type="line"/>
+      <point x="656" y="358"/>
+      <point x="747" y="265"/>
+      <point x="794" y="113"/>
+      <point x="794" y="0" type="qcurve"/>
+      <point x="645" y="0" type="line"/>
+      <point x="644" y="85"/>
+      <point x="622" y="189"/>
+      <point x="576" y="251"/>
+      <point x="539" y="272" type="qcurve"/>
+      <point x="420" y="0" type="line"/>
+    </contour>
+    <contour>
+      <point x="106" y="545" type="line"/>
+      <point x="133" y="663" type="line"/>
+      <point x="106" y="781" type="line"/>
+      <point x="139" y="781" type="line"/>
+      <point x="178" y="781"/>
+      <point x="224" y="741"/>
+      <point x="236" y="714" type="qcurve"/>
+      <point x="514" y="714" type="line"/>
+      <point x="526" y="741"/>
+      <point x="572" y="781"/>
+      <point x="611" y="781" type="qcurve"/>
+      <point x="644" y="781" type="line"/>
+      <point x="617" y="663" type="line"/>
+      <point x="644" y="545" type="line"/>
+      <point x="611" y="545" type="line"/>
+      <point x="572" y="545"/>
+      <point x="526" y="585"/>
+      <point x="514" y="612" type="qcurve"/>
+      <point x="236" y="612" type="line"/>
+      <point x="224" y="585"/>
+      <point x="178" y="545"/>
+      <point x="139" y="545" type="qcurve"/>
+    </contour>
+  </outline>
+</glyph>

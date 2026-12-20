@@ -1,0 +1,29 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="difat.eth" format="2">
+  <advance width="900"/>
+  <unicode hex="1394"/>
+  <outline>
+    <contour>
+      <point x="451" y="213" type="qcurve"/>
+      <point x="501" y="213"/>
+      <point x="578" y="181"/>
+      <point x="621" y="100"/>
+      <point x="621" y="29" type="qcurve"/>
+      <point x="621" y="0" type="line"/>
+      <point x="530" y="0" type="line"/>
+      <point x="530" y="26" type="line"/>
+      <point x="530" y="93"/>
+      <point x="488" y="147"/>
+      <point x="451" y="147" type="qcurve"/>
+      <point x="414" y="147"/>
+      <point x="371" y="93"/>
+      <point x="371" y="26" type="qcurve"/>
+      <point x="371" y="0" type="line"/>
+      <point x="280" y="0" type="line"/>
+      <point x="280" y="29" type="line"/>
+      <point x="280" y="83"/>
+      <point x="315" y="166"/>
+      <point x="390" y="213"/>
+    </contour>
+  </outline>
+</glyph>

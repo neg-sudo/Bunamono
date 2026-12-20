@@ -1,0 +1,57 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="sixMed.eth" format="2">
+  <advance width="900"/>
+  <outline>
+    <contour>
+      <point x="316" y="129" type="line"/>
+      <point x="316" y="185" type="line"/>
+      <point x="452" y="520" type="line"/>
+      <point x="377" y="520" type="line"/>
+      <point x="370" y="496"/>
+      <point x="344" y="459"/>
+      <point x="310" y="438"/>
+      <point x="290" y="438" type="qcurve"/>
+      <point x="269" y="438" type="line"/>
+      <point x="295" y="556" type="line"/>
+      <point x="269" y="674" type="line"/>
+      <point x="292" y="674" type="line"/>
+      <point x="312" y="674"/>
+      <point x="345" y="653"/>
+      <point x="370" y="616"/>
+      <point x="377" y="593" type="qcurve"/>
+      <point x="543" y="593" type="line"/>
+      <point x="543" y="534" type="line"/>
+      <point x="488" y="393" type="line"/>
+      <point x="510" y="393" type="line"/>
+      <point x="571" y="393"/>
+      <point x="646" y="328"/>
+      <point x="646" y="269" type="qcurve"/>
+      <point x="646" y="207"/>
+      <point x="562" y="129"/>
+      <point x="471" y="129" type="qcurve"/>
+    </contour>
+    <contour>
+      <point x="408" y="195" type="line"/>
+      <point x="454" y="195" type="line"/>
+      <point x="514" y="195"/>
+      <point x="557" y="235"/>
+      <point x="557" y="266" type="qcurve"/>
+      <point x="557" y="296"/>
+      <point x="519" y="325"/>
+      <point x="481" y="325" type="qcurve"/>
+      <point x="461" y="325" type="line"/>
+    </contour>
+    <contour>
+      <point x="148" y="710" type="line"/>
+      <point x="148" y="783" type="line"/>
+      <point x="751" y="783" type="line"/>
+      <point x="751" y="710" type="line"/>
+    </contour>
+    <contour>
+      <point x="148" y="-10" type="line"/>
+      <point x="148" y="63" type="line"/>
+      <point x="751" y="63" type="line"/>
+      <point x="751" y="-10" type="line"/>
+    </contour>
+  </outline>
+</glyph>

@@ -1,0 +1,49 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="sza.eth" format="2">
+  <advance width="900"/>
+  <unicode hex="1220"/>
+  <outline>
+    <contour>
+      <point x="284" y="-10" type="qcurve"/>
+      <point x="210" y="-10"/>
+      <point x="120" y="47"/>
+      <point x="80" y="147"/>
+      <point x="80" y="212" type="qcurve"/>
+      <point x="80" y="714" type="line"/>
+      <point x="228" y="714" type="line"/>
+      <point x="228" y="217" type="line"/>
+      <point x="228" y="168"/>
+      <point x="261" y="113"/>
+      <point x="301" y="113" type="qcurve"/>
+      <point x="328" y="113"/>
+      <point x="361" y="141"/>
+      <point x="376" y="188"/>
+      <point x="376" y="218" type="qcurve"/>
+      <point x="376" y="714" type="line"/>
+      <point x="524" y="714" type="line"/>
+      <point x="524" y="312" type="line"/>
+      <point x="524" y="279"/>
+      <point x="538" y="230"/>
+      <point x="572" y="204"/>
+      <point x="600" y="204" type="qcurve"/>
+      <point x="630" y="204"/>
+      <point x="661" y="233"/>
+      <point x="672" y="282"/>
+      <point x="672" y="311" type="qcurve"/>
+      <point x="672" y="714" type="line"/>
+      <point x="820" y="714" type="line"/>
+      <point x="820" y="309" type="line"/>
+      <point x="820" y="268"/>
+      <point x="800" y="186"/>
+      <point x="753" y="119"/>
+      <point x="672" y="79"/>
+      <point x="611" y="79" type="qcurve"/>
+      <point x="567" y="79"/>
+      <point x="497" y="108"/>
+      <point x="477" y="130" type="qcurve"/>
+      <point x="461" y="82"/>
+      <point x="402" y="20"/>
+      <point x="326" y="-10"/>
+    </contour>
+  </outline>
+</glyph>

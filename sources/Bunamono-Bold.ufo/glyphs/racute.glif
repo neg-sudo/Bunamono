@@ -1,0 +1,46 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="racute" format="2">
+  <advance width="900"/>
+  <unicode hex="0155"/>
+  <outline>
+    <contour>
+      <point x="561" y="556" type="qcurve"/>
+      <point x="572" y="556"/>
+      <point x="602" y="554"/>
+      <point x="611" y="552" type="qcurve"/>
+      <point x="600" y="412" type="line"/>
+      <point x="593" y="414"/>
+      <point x="566" y="417"/>
+      <point x="556" y="417" type="qcurve"/>
+      <point x="527" y="417"/>
+      <point x="473" y="402"/>
+      <point x="430" y="370"/>
+      <point x="405" y="317"/>
+      <point x="405" y="278" type="qcurve"/>
+      <point x="405" y="0" type="line"/>
+      <point x="256" y="0" type="line"/>
+      <point x="256" y="546" type="line"/>
+      <point x="369" y="546" type="line"/>
+      <point x="391" y="454" type="line"/>
+      <point x="398" y="454" type="line"/>
+      <point x="414" y="482"/>
+      <point x="462" y="528"/>
+      <point x="525" y="556"/>
+    </contour>
+    <contour>
+      <point x="643" y="756" type="line"/>
+      <point x="629" y="742"/>
+      <point x="583" y="702"/>
+      <point x="530" y="658"/>
+      <point x="479" y="619"/>
+      <point x="460" y="606" type="qcurve"/>
+      <point x="361" y="606" type="line"/>
+      <point x="361" y="619" type="line"/>
+      <point x="377" y="638"/>
+      <point x="420" y="689"/>
+      <point x="462" y="744"/>
+      <point x="476" y="766" type="qcurve"/>
+      <point x="643" y="766" type="line"/>
+    </contour>
+  </outline>
+</glyph>

@@ -1,0 +1,58 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="rya.eth" format="2">
+  <advance width="900"/>
+  <unicode hex="1358"/>
+  <outline>
+    <contour>
+      <point x="387" y="-10" type="qcurve"/>
+      <point x="270" y="-10"/>
+      <point x="157" y="93"/>
+      <point x="157" y="183" type="qcurve"/>
+      <point x="157" y="243"/>
+      <point x="199" y="326"/>
+      <point x="278" y="394"/>
+      <point x="334" y="431" type="qcurve"/>
+      <point x="378" y="460"/>
+      <point x="430" y="509"/>
+      <point x="456" y="559"/>
+      <point x="465" y="617"/>
+      <point x="465" y="655" type="qcurve"/>
+      <point x="556" y="655" type="line"/>
+      <point x="556" y="607"/>
+      <point x="538" y="529"/>
+      <point x="498" y="461"/>
+      <point x="434" y="400"/>
+      <point x="387" y="369" type="qcurve"/>
+      <point x="340" y="338"/>
+      <point x="280" y="286"/>
+      <point x="252" y="228"/>
+      <point x="252" y="188" type="qcurve"/>
+      <point x="252" y="156"/>
+      <point x="276" y="103"/>
+      <point x="335" y="72"/>
+      <point x="387" y="72" type="qcurve"/>
+      <point x="467" y="72"/>
+      <point x="539" y="154"/>
+      <point x="539" y="232" type="qcurve"/>
+      <point x="539" y="256" type="line"/>
+      <point x="631" y="256" type="line"/>
+      <point x="631" y="231" type="line"/>
+      <point x="631" y="119"/>
+      <point x="515" y="-10"/>
+    </contour>
+    <contour>
+      <point x="743" y="752" type="line"/>
+      <point x="709" y="597" type="line"/>
+      <point x="281" y="597" type="line"/>
+      <point x="247" y="752" type="line"/>
+      <point x="267" y="752" type="line"/>
+      <point x="297" y="752"/>
+      <point x="345" y="708"/>
+      <point x="355" y="670" type="qcurve"/>
+      <point x="635" y="670" type="line"/>
+      <point x="646" y="708"/>
+      <point x="693" y="752"/>
+      <point x="723" y="752" type="qcurve"/>
+    </contour>
+  </outline>
+</glyph>

@@ -1,0 +1,30 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="ha.eth" format="2">
+  <advance width="900"/>
+  <unicode hex="1200"/>
+  <outline>
+    <contour>
+      <point x="447" y="-10" type="qcurve"/>
+      <point x="365" y="-10"/>
+      <point x="260" y="46"/>
+      <point x="210" y="153"/>
+      <point x="210" y="228" type="qcurve"/>
+      <point x="210" y="714" type="line"/>
+      <point x="358" y="714" type="line"/>
+      <point x="358" y="233" type="line"/>
+      <point x="358" y="175"/>
+      <point x="400" y="113"/>
+      <point x="451" y="113" type="qcurve"/>
+      <point x="486" y="113"/>
+      <point x="525" y="144"/>
+      <point x="541" y="199"/>
+      <point x="541" y="234" type="qcurve"/>
+      <point x="541" y="714" type="line"/>
+      <point x="689" y="714" type="line"/>
+      <point x="689" y="226" type="line"/>
+      <point x="689" y="157"/>
+      <point x="641" y="50"/>
+      <point x="534" y="-10"/>
+    </contour>
+  </outline>
+</glyph>

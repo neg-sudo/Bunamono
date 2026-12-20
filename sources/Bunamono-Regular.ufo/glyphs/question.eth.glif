@@ -1,0 +1,49 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="question.eth" format="2">
+  <advance width="900"/>
+  <unicode hex="1367"/>
+  <outline>
+    <contour>
+      <point x="450" y="539" type="qcurve"/>
+      <point x="423" y="539"/>
+      <point x="386" y="571"/>
+      <point x="386" y="607" type="qcurve"/>
+      <point x="386" y="645"/>
+      <point x="423" y="675"/>
+      <point x="450" y="675" type="qcurve"/>
+      <point x="476" y="675"/>
+      <point x="514" y="645"/>
+      <point x="514" y="607" type="qcurve"/>
+      <point x="514" y="571"/>
+      <point x="476" y="539"/>
+    </contour>
+    <contour>
+      <point x="450" y="300" type="qcurve"/>
+      <point x="423" y="300"/>
+      <point x="386" y="332"/>
+      <point x="386" y="368" type="qcurve"/>
+      <point x="386" y="406"/>
+      <point x="423" y="436"/>
+      <point x="450" y="436" type="qcurve"/>
+      <point x="476" y="436"/>
+      <point x="514" y="406"/>
+      <point x="514" y="368" type="qcurve"/>
+      <point x="514" y="332"/>
+      <point x="476" y="300"/>
+    </contour>
+    <contour>
+      <point x="450" y="61" type="qcurve"/>
+      <point x="423" y="61"/>
+      <point x="386" y="93"/>
+      <point x="386" y="129" type="qcurve"/>
+      <point x="386" y="167"/>
+      <point x="423" y="197"/>
+      <point x="450" y="197" type="qcurve"/>
+      <point x="476" y="197"/>
+      <point x="514" y="167"/>
+      <point x="514" y="129" type="qcurve"/>
+      <point x="514" y="93"/>
+      <point x="476" y="61"/>
+    </contour>
+  </outline>
+</glyph>

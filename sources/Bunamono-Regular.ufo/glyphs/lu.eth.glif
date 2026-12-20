@@ -1,0 +1,35 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="lu.eth" format="2">
+  <advance width="900"/>
+  <unicode hex="1209"/>
+  <outline>
+    <contour>
+      <point x="735" y="204" type="line"/>
+      <point x="705" y="204"/>
+      <point x="658" y="249"/>
+      <point x="647" y="286" type="qcurve"/>
+      <point x="507" y="286" type="line"/>
+      <point x="507" y="359" type="line"/>
+      <point x="721" y="359" type="line"/>
+      <point x="755" y="204" type="line"/>
+    </contour>
+    <contour>
+      <point x="146" y="0" type="line"/>
+      <point x="160" y="143"/>
+      <point x="198" y="340"/>
+      <point x="255" y="468"/>
+      <point x="339" y="541"/>
+      <point x="398" y="559" type="qcurve"/>
+      <point x="350" y="714" type="line"/>
+      <point x="447" y="714" type="line"/>
+      <point x="668" y="0" type="line"/>
+      <point x="573" y="0" type="line"/>
+      <point x="422" y="486" type="line"/>
+      <point x="384" y="477"/>
+      <point x="324" y="424"/>
+      <point x="278" y="316"/>
+      <point x="245" y="137"/>
+      <point x="234" y="0" type="qcurve"/>
+    </contour>
+  </outline>
+</glyph>
