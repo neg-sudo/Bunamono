@@ -13,7 +13,8 @@ from pathlib import Path
 from fontTools.pens.boundsPen import BoundsPen
 from fontTools.pens.recordingPen import DecomposingRecordingPen
 from fontTools.pens.ttGlyphPen import TTGlyphPen
-from fontTools.ttLib import TTFont
+from fontTools.ttLib import TTFont, newTable
+from fontTools.ttLib.tables import ttProgram
 from fontTools.varLib.instancer import instantiateVariableFont
 
 ROOT = Path(__file__).resolve().parent
@@ -59,12 +60,9 @@ def set_names(font, full, ps, style):
     }
     for name_id, text in values.items():
         table.setName(text, name_id, 3, 1, 0x409)
-        table.setName(text, name_id, 1, 0, 0)
-    # drop stale records that could carry the upstream family name
+    # Google Fonts requires no legacy Macintosh (platform 1) name records.
     for rec in list(table.names):
-        if rec.nameID in values:
-            continue
-        if rec.nameID in (7, 8, 9, 10, 11, 12, 18, 19, 20, 21, 22):
+        if rec.platformID == 1:
             table.names.remove(rec)
 
 
@@ -107,14 +105,37 @@ def build(weight, style, outfile):
         g.removeHinting()  # drop now-invalid TrueType hinting instructions
 
     # 3. Font-wide metrics and flags.
-    font["head"].unitsPerEm = UPM
-    font["post"].isFixedPitch = 1
-    font["post"].italicAngle = 0
-    for tag in ("fpgm", "prep", "cvt "):
+    head = font["head"]
+    head.unitsPerEm = UPM
+    head.fontRevision = 1.0
+    head.macStyle = 0 if style == "Regular" else 1
+
+    post = font["post"]
+    post.isFixedPitch = 1
+    post.italicAngle = 0
+
+    os2 = font["OS/2"]
+    os2.fsSelection = 0x0040 if style == "Regular" else 0x0020
+    os2.xAvgCharWidth = ADV
+    os2.panose.bProportion = 9  # PANOSE "monospaced"
+
+    # No glyph hints survive the re-metricing; drop them but keep the small
+    # prep program that enables smart dropout control for unhinted outlines.
+    for tag in ("fpgm", "cvt "):
         if tag in font:
             del font[tag]
+    prep = newTable("prep")
+    prep.program = ttProgram.Program()
+    prep.program.fromBytecode(b"\xb8\x01\xff\x85\xb0\x04\x8d")
+    font["prep"] = prep
     if "maxp" in font:
-        font["maxp"].maxSizeOfInstructions = 0
+        font["maxp"].maxSizeOfInstructions = 7
+
+    # All glyphs are spacing in a monospace font, so an inherited GDEF
+    # GlyphClassDef marking accents as non-spacing is no longer valid.
+    if "GDEF" in font:
+        gdef = font["GDEF"].table
+        gdef.GlyphClassDef = None  # GPOS still needs MarkGlyphSetsDef
 
     full = f"{FAMILY} {style}"
     ps = f"{FAMILY}-{style}"
